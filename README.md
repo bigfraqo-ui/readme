@@ -1,3 +1,5 @@
+## Summary
+
 # FridgeChef: Zero-Waste Recipe Generator
 
 ## Your idea in a nutshell
