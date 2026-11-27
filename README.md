@@ -1,4 +1,6 @@
 # FridgeChef: Zero-Waste Recipe Generator
 
 ## Summary
-FridgeChef is a mobile app that scans the ingredients you already have in your fridge or pantry and suggests quick, balanced recipes to reduce household food waste.
+Summary
+
+This project is designed to provide a simple and user-friendly solution for everyday tasks. It aims to make tasks easier, faster, and more efficient. The project focuses on usability, simplicity, and a smooth user experience.
